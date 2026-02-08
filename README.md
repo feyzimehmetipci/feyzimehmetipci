@@ -43,15 +43,6 @@ Currently, I'm focused on building resilient microservices architectures, explor
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GITHUB_KULLANICI_ADIN&show_icons=true&theme=radical" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GITHUB_KULLANICI_ADIN&layout=compact&theme=radical" height="150" alt="languages graph"  />
-</div>
-
----
-
 <div align="center">
   Connect with me: <br>
   <a href="https://linkedin.com/in/SENIN_LINKEDIN_ADRESIN" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
