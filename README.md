@@ -1,4 +1,4 @@
-# Hi there, I'm [Adın]! 👋
+# Hi there, I'm Feyzi! 👋
 
 I'm a **Principal Software Architect** passionate about designing scalable, distributed systems and crafting clean, maintainable code within the **.NET ecosystem**.
 
